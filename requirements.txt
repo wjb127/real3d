@@ -1,0 +1,4 @@
+numpy
+moderngl
+OpenEXR>=3.3
+pillow

@@ -1,0 +1,88 @@
+{
+ "fps": 24,
+ "size": [
+  1920,
+  1080
+ ],
+ "look": "film",
+ "title_y": 0.14,
+ "crf": 15,
+ "out": "final.mp4",
+ "shots": [
+  {
+   "dir": "out/snow_cabin",
+   "frames": 96,
+   "ex": 1.3,
+   "bloom": 0.14,
+   "sat": 0.95,
+   "fog": {
+    "col": [
+     0.1,
+     0.128,
+     0.175
+    ],
+    "len": 70,
+    "depth": 120,
+    "start": 4,
+    "max": 0.9,
+    "sky": 0.8,
+    "h0": 0.0,
+    "h1": 5
+   }
+  },
+  {
+   "dir": "out/snow_window",
+   "frames": 84,
+   "ex": 1.0,
+   "bloom": 0.12,
+   "sat": 0.8,
+   "fog": {
+    "col": [
+     0.045,
+     0.07,
+     0.115
+    ],
+    "len": 22,
+    "depth": 120,
+    "start": 3.5,
+    "max": 0.85,
+    "sky": 0.8,
+    "h0": 0.0,
+    "h1": 3
+   }
+  },
+  {
+   "dir": "out/snow_lantern",
+   "frames": 84,
+   "ex": 1.15,
+   "bloom": 0.14,
+   "sat": 0.95
+  },
+  {
+   "dir": "out/snow_dawn",
+   "frames": 96,
+   "zoom": 1.02,
+   "ex": 0.88,
+   "bloom": 0.12,
+   "sat": 0.86,
+   "fog": {
+    "col": [
+     0.5,
+     0.4,
+     0.36
+    ],
+    "len": 330,
+    "depth": 160,
+    "start": 14,
+    "max": 0.6,
+    "sky": 0.0
+   },
+   "title": [
+    "ONE NIGHT OF SNOW",
+    "",
+    1.2
+   ],
+   "fade_out": 0.6
+  }
+ ]
+}
